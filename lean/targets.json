@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-192100-6424-DistinctTotientRunsExceedEveryLogPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c726e2f861801d641b4e0e350a204dd249dbb1f666d9dd6e9a65171989379f13",
+      "source": {
+        "revision": "7e637019b26faa1fed7f2fcab7ed3f1cff937d70",
+        "path": "README.md",
+        "sha256": "645a71c277672f8c3c7a9ad0561e03df38e099e12c102a03d680ab8c77ff7438",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "§1, printed page 67 (PDF page 3), paragraph beginning “I further expect”, conjecture on consecutive integers with distinct totient values",
+        "prior_credit": "Paul Erdős posed the conjecture. Thomas F. Bloom's Erdős Problems index records the start-bound formulation as Problem 1004, and the Formal Conjectures authors formalized that formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $c>0$, there is a threshold $x_0(c)>1$ such that for every real $x>x_0(c)$ there is a block of $L_c(x)$ consecutive positive integers, all at most $x$, on which Euler's totient values are pairwise distinct. The block length is\n$$L_c(x)=\\lceil(\\log x)^c\\rceil-1.$$\nEquivalently, there is a nonnegative integer $n$ with $1\\le L_c(x)$ and $n+L_c(x)\\le x$ such that $\\varphi$ is injective on $\\{n+1,\\ldots,n+L_c(x)\\}$.",
+          "title": "Erdős Problem 1004 on long runs with pairwise distinct totients",
+          "value": "The formal statement fixes the required block length and makes the upper endpoint explicit. It captures how large a collision-free run of Euler totients can be within an initial interval."
+        },
+        "zh": {
+          "statement": "对每个实数 $c>0$，都存在阈值 $x_0(c)>1$，使得对每个实数 $x>x_0(c)$，都存在一段由 $L_c(x)$ 个连续正整数组成的区间，其中每个整数都不超过 $x$，且欧拉函数值两两不同。区间长度为\n$$L_c(x)=\\lceil(\\log x)^c\\rceil-1.$$\n等价地，存在非负整数 $n$，满足 $1\\le L_c(x)$ 和 $n+L_c(x)\\le x$，且 $\\varphi$ 在 $\\{n+1,\\ldots,n+L_c(x)\\}$ 上为单射。",
+          "title": "欧拉函数值两两不同的长连续整数段（埃尔德什第 1004 题）",
+          "value": "形式化明确规定区间长度和右端点，刻画给定正整数上界内欧拉函数值两两不同的连续区间可以有多长。"
+        }
+      }
+    }
+  }
 }
